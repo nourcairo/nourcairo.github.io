@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نور القاهرة — كهرباء وتأسيس وتشطيب في القاهرة الجديدة</title>
+<meta name="description" content="تأسيس وتشطيب وصيانة كهرباء وتركيب كاميرات في القاهرة الجديدة. صيانة تكييف بفريق متخصص. أجهزة مستعملة بحالة مضمونة.">
+<style>
+  :root{
+    --ink:#0c0e11; --ink2:#14181d; --paper:#f7f5f0; --paper2:#efece4;
+    --gold:#c9a24a; --gold-soft:#e2c98c; --line:rgba(201,162,74,.42);
+    --muted:#6f6a61; --teal:#2b5f63; --teal-bg:#e9f0ef;
+    --fs:'Noto Kufi Arabic','Noto Sans Arabic',system-ui,sans-serif;
+    --fb:'Noto Sans Arabic','Noto Kufi Arabic',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{background:#ded9cd}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--fb); font-size:16px; line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.brand,.num,.btn{font-family:var(--fs)}
+  .wrap{max-width:640px; margin:0 auto; padding:0 22px}
+  a{color:inherit}
+
+  /* top demo bar */
+  .topbar{
+    background:#000; color:#d9d2c2; font-size:11.5px; letter-spacing:.02em;
+    text-align:center; padding:7px 14px; font-family:var(--fb);
+  }
+
+  /* header */
+  header{background:var(--ink); color:#f4efe4; padding:16px 0 18px; border-bottom:1px solid rgba(201,162,74,.22)}
+  .hrow{display:flex; align-items:center; justify-content:space-between; gap:12px}
+  .brand{font-size:19px; font-weight:700; letter-spacing:.01em}
+  .brand small{display:block; font-family:var(--fb); font-weight:400; font-size:11.5px; color:#a99f8c; letter-spacing:0; margin-top:2px}
+  .chip{
+    font-family:var(--fb); font-size:10.5px; color:var(--gold-soft);
+    border:1px solid var(--line); border-radius:999px; padding:3px 9px; white-space:nowrap;
+  }
+
+  /* hero */
+  .hero{background:var(--ink); color:#f6f1e6; padding:34px 0 30px}
+  .hero-inner{
+    max-width:640px; margin:0 auto; padding:26px 22px 30px;
+    border:1px solid var(--line); border-radius:2px;
+    position:relative;
+  }
+  .hero-inner:before{
+    content:""; position:absolute; inset:5px; border:1px solid rgba(201,162,74,.16); pointer-events:none;
+  }
+  .eyebrow{
+    font-size:11px; letter-spacing:0; color:var(--gold-soft);
+    margin:0 0 14px; font-family:var(--fb);
+  }
+  h1{font-size:30px; line-height:1.5; margin:0 0 14px; font-weight:700}
+  h1 em{font-style:normal; color:var(--gold-soft)}
+  .hero p{color:#c8c0b0; font-size:14.5px; margin:0 0 22px; line-height:1.9}
+  .hero .cta{display:flex; flex-direction:column; gap:10px}
+  .trust{
+    list-style:none; margin:24px 0 0; padding:18px 0 0; border-top:1px solid rgba(201,162,74,.2);
+    font-size:11.5px; color:#b9b0a0;
+  }
+  .trust{display:grid; grid-template-columns:1fr 1fr; gap:8px 14px}
+  .trust li{display:flex; align-items:center; gap:6px}
+  .trust li:before{content:""; width:4px; height:4px; background:var(--gold); border-radius:50%; display:inline-block}
+
+  /* buttons */
+  .btn{
+    display:flex; align-items:center; justify-content:center; gap:9px;
+    background:var(--gold); color:#171208; text-decoration:none;
+    font-size:14.5px; font-weight:700; padding:14px 20px; border-radius:2px;
+    letter-spacing:.01em; border:1px solid var(--gold);
+  }
+  .btn.ghost{background:transparent; color:#f0e8d6; border-color:rgba(201,162,74,.45)}
+  .wai{font-size:15px}
+  .sec.dark .btn, .sec.frame .btn{background:var(--gold); color:#171208}
+  .sec.white .btn, .sec.light .btn{background:var(--ink); color:#f6f1e6; border-color:var(--ink)}
+
+  /* area strip */
+  .area{background:var(--paper2); border-bottom:1px solid #e2ddd0}
+  .area .wrap{display:flex; align-items:center; gap:10px; padding:12px 22px; font-size:12.5px; color:#57524a}
+  .area .pin{color:var(--gold); font-size:14px}
+
+  /* sections */
+  .sec{padding:44px 0 40px; border-bottom:1px solid #e4dfd2}
+  .sec.light{background:var(--paper)}
+  .sec.white{background:#fff}
+  .sec.dark{background:var(--ink); color:#f4efe4; border-bottom:none}
+  .sec.dark .lead{color:#bdb4a4}
+  .sec.dark .items li{color:#e7e0d1; border-color:rgba(201,162,74,.16)}
+  .sec.frame{background:var(--ink2); color:#f4efe4}
+  .sec.frame .wrap{
+    border:1px solid var(--line); outline:1px solid rgba(201,162,74,.18); outline-offset:5px;
+    border-radius:2px; padding:30px 22px;
+  }
+  .sec.frame .lead{color:#bdb4a4}
+  .sec.frame .items li{color:#e7e0d1; border-color:rgba(201,162,74,.16)}
+
+  .kick{display:flex; align-items:baseline; gap:10px; margin-bottom:10px}
+  .kick .n{font-size:12px; color:var(--gold); letter-spacing:.12em}
+  .kick .lbl{font-size:11.5px; letter-spacing:0; color:var(--muted)}
+  .sec.dark .kick .lbl, .sec.frame .kick .lbl{color:#948b7b}
+  h2{font-size:22px; line-height:1.6; margin:0 0 10px; font-weight:700}
+  .lead{color:#5c574f; font-size:14px; margin:0 0 22px; line-height:1.95}
+
+  .items{list-style:none; margin:0 0 24px; padding:0}
+  .items li{
+    border-top:1px solid #e6e1d4; padding:11px 0; font-size:14px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .items li:last-child{border-bottom:1px solid #e6e1d4}
+  .items li:before{content:""; width:5px; height:5px; border:1px solid var(--gold); transform:rotate(45deg); flex:none}
+
+  /* camera icon grid */
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:rgba(201,162,74,.2); margin:0 0 24px}
+  .grid div{background:var(--ink2); padding:14px 12px; font-size:13px; color:#e7e0d1}
+  .grid div span{display:block; color:var(--gold-soft); font-size:14px; margin-bottom:4px}
+
+  /* AC division — deliberately different look */
+  .ac{background:var(--teal-bg); border-top:1px solid #d3e0df; border-bottom:1px solid #d3e0df}
+  .ac .wrap{padding-top:40px; padding-bottom:40px}
+  .ac .badge{
+    display:inline-flex; align-items:center; gap:7px; background:var(--teal); color:#eaf3f2;
+    font-size:10.5px; letter-spacing:.06em; padding:5px 11px; border-radius:999px; margin-bottom:14px;
+    font-family:var(--fb);
+  }
+  .ac h2{color:#12363a}
+  .ac .kick .n{color:var(--teal)}
+  .ac .lead{color:#3c5f62}
+  .ac .items li{border-color:#cddcdb; color:#22474a}
+  .ac .items li:before{border-color:var(--teal)}
+  .ac .note{
+    background:#fff; border:1px solid #cfdedd; border-right:3px solid var(--teal);
+    padding:12px 14px; font-size:12.5px; color:#31585b; line-height:1.85; margin:0 0 22px;
+  }
+  .ac .btn{background:var(--teal); border-color:var(--teal); color:#fff}
+
+  /* products */
+  .prod{background:var(--paper)}
+  .prod .promise{
+    border:1px solid var(--line); background:#fffdf7; padding:13px 15px; font-size:13px;
+    color:#4a453d; line-height:1.9; margin:0 0 22px;
+  }
+  .prod .promise b{color:var(--ink)}
+  .cards{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:0 0 22px}
+  .card{border:1px solid #e2ddd0; background:#fff; padding:14px 13px}
+  .card h3{font-size:14px; margin:0 0 3px; font-weight:700}
+  .card p{font-size:11.5px; color:var(--muted); margin:0; line-height:1.7}
+
+  /* booking choices */
+  .choose{background:var(--ink); color:#f4efe4; padding:44px 0 96px}
+  .choose h2{color:#f6f1e6}
+  .choose .lead{color:#bdb4a4}
+  .choose .kick .lbl{color:#948b7b}
+  .opts{display:flex; flex-direction:column; gap:1px; background:rgba(201,162,74,.22); margin:0 0 20px}
+  .opts a{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    background:var(--ink); text-decoration:none; padding:15px 16px; font-size:14px; color:#f0e8d6;
+    font-family:var(--fs);
+  }
+  .opts a i{font-style:normal; font-size:11px; color:var(--gold-soft); font-family:var(--fb); letter-spacing:.04em}
+  .choose .fine{font-size:11.5px; color:#8d8474; margin:0}
+
+  /* footer */
+  footer{background:#000; color:#9c9384; padding:26px 0 84px; font-size:12px}
+  footer .brand{font-size:16px; color:#f0e8d6; margin-bottom:6px}
+  footer p{margin:0 0 6px; line-height:1.9}
+  footer a{color:var(--gold-soft); text-decoration:none}
+  footer .small{font-size:10.5px; color:#6c6459; margin-top:12px}
+
+  /* sticky whatsapp */
+  .sticky{
+    position:fixed; inset-inline:0; bottom:0; background:#0a0c0e; border-top:1px solid rgba(201,162,74,.3);
+    padding:10px 14px; display:flex; gap:10px; align-items:center; z-index:20;
+  }
+  .sticky .who{font-size:10.5px; color:#9c9384; line-height:1.5; flex:none; font-family:var(--fb)}
+  .sticky .who b{display:block; color:#f0e8d6; font-size:11.5px; font-family:var(--fb); font-weight:700}
+  .sticky .btn{flex:1; padding:12px 14px; font-size:13.5px}
+
+  @media (min-width:900px){ .sticky{display:none} footer{padding-bottom:26px} }
+  @media (min-width:620px){
+    h1{font-size:36px}
+    h2{font-size:26px}
+    .hero .cta{flex-direction:row}
+    .hero .cta .btn{flex:1}
+    .cards{grid-template-columns:repeat(4,1fr)}
+    .grid{grid-template-columns:repeat(3,1fr)}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">نسخة تجريبية للعرض — الخدمات والأسعار مبدئية</div>
+
+<header>
+  <div class="wrap hrow">
+    <div class="brand">نور القاهرة<small>كهرباء · تأسيس وتشطيب وصيانة</small></div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">القاهرة الجديدة</p>
+    <h1>حلول كهربائية <em>متكاملة بإتقان</em></h1>
+    <p>تأسيس وتشطيب وصيانة كهرباء وتركيب كاميرات، بمعاينة قبل التنفيذ وضمان على التركيب. وصيانة التكييف بفريق تكييف متخصص. كما نوفر أجهزة مستعملة مفحوصة يمكنكم حجزها لدينا.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D9%84%D9%84%D8%B4%D8%BA%D9%84%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span class="wai" aria-hidden="true">✆</span>احجز عبر واتساب</a>
+      <a class="btn ghost" href="#services">استعرض الخدمات</a>
+    </div>
+    <ul class="trust">
+      <li>معاينة قبل التنفيذ</li>
+      <li>خامات أصلية</li>
+      <li>ضمان على التركيب</li>
+      <li>فريق مختص</li>
+    </ul>
+  </div>
+</section>
+
+<div class="area">
+  <div class="wrap"><span class="pin">◉</span> نخدم القاهرة الجديدة بالكامل</div>
+</div>
+
+<div id="services">
+
+<section class="sec light" id="tasis">
+  <div class="wrap">
+    <div class="kick"><span class="n">٠١</span><span class="lbl">تأسيس</span></div>
+    <h2>تأسيس الكهرباء من الصفر</h2>
+    <p class="lead">قبل أعمال المحارة والتشطيب، ننفذ التأسيس الكهربائي بدقة، وكل بند يُحتسب وفق المساحة والاستخدام.</p>
+    <ul class="items"><li>تأسيس من الصفر</li><li>مواسير وعلب تمديد</li><li>لوحة توزيع وقواطع</li><li>حمايات اللوحة</li><li>تأريض</li><li>اختبار وتسليم</li></ul>
+    <a class="btn" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener">
+      <span class="wai" aria-hidden="true">✆</span>احجز تأسيس
+    </a>
+  </div>
+</section>
+
+<section class="sec dark" id="tashib">
+  <div class="wrap">
+    <div class="kick"><span class="n">٠٢</span><span class="lbl">تشطيب</span></div>
+    <h2>تشطيب الكهرباء والإضاءة</h2>
+    <p class="lead">الجزء الذي تستخدمه يومياً: الإضاءة والمفاتيح والمقابس.</p>
+    <ul class="items"><li>إضاءة LED سقفية</li><li>نجف</li><li>مقابس ومفاتيح</li><li>ديمر</li><li>ستائر كهربائية</li><li>تنسيق إضاءة</li></ul>
+    <a class="btn" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener">
+      <span class="wai" aria-hidden="true">✆</span>احجز تشطيب
+    </a>
+  </div>
+</section>
+
+<section class="sec white" id="siana">
+  <div class="wrap">
+    <div class="kick"><span class="n">٠٣</span><span class="lbl">صيانة</span></div>
+    <h2>صيانة كهربائية</h2>
+    <p class="lead">عطل في المنزل أو مكان العمل؟ نعاين أولاً ثم نصلح.</p>
+    <ul class="items"><li>فصل متكرر للقواطع</li><li>صيانة لوحة التوزيع</li><li>أعطال الإضاءة</li><li>مقابس محترقة</li><li>تأريض</li><li>صيانة دورية</li><li>فحص وتجديد حمايات اللوحة</li></ul>
+    <a class="btn" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener">
+      <span class="wai" aria-hidden="true">✆</span>احجز صيانة
+    </a>
+  </div>
+</section>
+
+<section class="sec frame" id="cameras">
+  <div class="wrap">
+    <div class="kick"><span class="n">٠٤</span><span class="lbl">كاميرات</span></div>
+    <h2>تركيب كاميرات وأنظمة أمان</h2>
+    <p class="lead">كاميرات مضبوطة للمتابعة على الهاتف وجاهزة للعمل من اليوم الأول.</p>
+    <ul class="items"><li>كاميرات داخلية</li><li>كاميرات خارجية</li><li>متابعة عبر الهاتف</li><li>إنتركم</li><li>أكسس كنترول وبصمة</li><li>شبكة وواي فاي</li><li>تخزين وأرشفة</li></ul>
+    <a class="btn" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener">
+      <span class="wai" aria-hidden="true">✆</span>احجز كاميرات
+    </a>
+  </div>
+</section>
+</div>
+
+<section class="sec ac" id="ac">
+  <div class="wrap">
+    <span class="badge">◈ قسم متخصص — فريق تكييف مستقل</span>
+    <div class="kick"><span class="n">٠٥</span><span class="lbl">تكييف</span></div>
+    <h2>صيانة التكييف</h2>
+    <p class="lead">صيانة التكييف تخصص مستقل، لذلك ينفذها فريق تكييف متخصص منفصل عن فريق الكهرباء، بمعداته وأسلوب عمله.</p>
+    <div class="note">لا يتولى الكهربائي أعمال التكييف؛ يحضر فني تكييف متخصص مسؤول عن العمل وعن الضمان.</div>
+    <ul class="items"><li>تنظيف وشحن فريون</li><li>أعطال التبريد</li><li>صيانة دورية</li><li>فك وتركيب</li><li>غسيل وحدات</li><li>قطع غيار</li></ul>
+    <a class="btn" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%AA%D9%83%D9%8A%D9%8A%D9%81%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span class="wai" aria-hidden="true">✆</span>احجز صيانة تكييف</a>
+  </div>
+</section>
+
+<section class="sec prod" id="products">
+  <div class="wrap">
+    <div class="kick"><span class="n">٠٦</span><span class="lbl">أجهزة</span></div>
+    <h2>أجهزة مستعملة عندنا</h2>
+    <p class="promise"><b>أجهزة مستعملة مملوكة لنا</b>، نفحصها قبل التسليم وحالتها مضمونة من عندنا، لتشتري وأنت مطمئن من مصدر موثوق.</p>
+    <div class="cards"><div class="card"><h3>تكييفات</h3><p>مستعملة، متفحصة قبل التسليم</p></div><div class="card"><h3>غسالات</h3><p>مستعملة، متفحصة قبل التسليم</p></div><div class="card"><h3>ثلاجات</h3><p>مستعملة، متفحصة قبل التسليم</p></div><div class="card"><h3>سخانات</h3><p>مستعملة، متفحصة قبل التسليم</p></div></div>
+    <a class="btn" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D9%84%D8%A9%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span class="wai" aria-hidden="true">✆</span>اسأل عن جهاز</a>
+  </div>
+</section>
+
+<section class="choose">
+  <div class="wrap">
+    <div class="kick"><span class="n">◈</span><span class="lbl">اختيارات الحجز</span></div>
+    <h2>ما الخدمة التي ترغب في حجزها؟</h2>
+    <p class="lead">اختر الخدمة وستفتح لك رسالة واتساب جاهزة للإرسال مباشرة.</p>
+    <div class="opts"><a href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span>احجز تأسيس</span><i>احجز ←</i></a><a href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span>احجز تشطيب</span><i>احجز ←</i></a><a href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span>احجز صيانة</span><i>احجز ←</i></a><a href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span>احجز كاميرات</span><i>احجز ←</i></a><a href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%AA%D9%83%D9%8A%D9%8A%D9%81%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span>احجز صيانة تكييف</span><i>احجز ←</i></a><a href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D9%84%D8%A9%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span>اسأل عن جهاز</span><i>اسأل ←</i></a></div>
+    <p class="fine">تُحجز الأجهزة المستعملة من نفس الاختيارات. تُحدَّد الأسعار بعد المعاينة.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">نور القاهرة</div>
+    <p>القاهرة الجديدة بالكامل، مع معاينة قبل التنفيذ.</p>
+    <p>واتساب: <a href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D9%84%D9%84%D8%B4%D8%BA%D9%84%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><bdi dir="ltr">0100 447 6962</bdi></a></p>
+    <p class="small">نسخة تجريبية للعرض — الخدمات والأجهزة مبدئية.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <div class="who"><b>نور القاهرة</b><bdi dir="ltr">0100 447 6962</bdi></div>
+  <a class="btn" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D9%84%D9%84%D8%B4%D8%BA%D9%84%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener"><span class="wai" aria-hidden="true">✆</span>احجز عبر واتساب</a>
+</div>
+
+</body>
+      </html>
