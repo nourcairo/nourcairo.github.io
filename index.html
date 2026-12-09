@@ -62,6 +62,9 @@ body,.panel{background-color:#f7f5f0;background-image:url("data:image/svg+xml;ut
 .lang button{min-height:30px;padding:0 9px;border:0;border-radius:8px;background:none;color:var(--gold-soft);font-family:var(--fs);font-size:13px;font-weight:700;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
 .used span{cursor:pointer}
+html[dir=ltr] .used{display:flex;flex-wrap:wrap;gap:6px}
+html[dir=ltr] .used b{flex:0 0 100%}
+html[dir=ltr] .used span{flex:0 0 auto;padding:7px 12px}
 html[dir=ltr] .pbody li{padding-right:0;padding-left:18px}
 html[dir=ltr] .pbody li:before{right:auto;left:0}
 </style></head><body><div class="top"><div class="wrap">
