@@ -3,6 +3,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>نور القاهرة | كهرباء وكاميرات وتكييف وأجهزة مستعملة</title>
 <meta name="description" content="تأسيس وتشطيب وصيانة الكهرباء، وكاميرات ودش وإنترنت وأقفال ذكية، وصيانة التكييف، وأجهزة مستعملة بحالة الجديد في القاهرة الجديدة.">
+<meta name="theme-color" content="#0c0e11">
+<link rel="canonical" href="https://nourcairo.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="نور القاهرة">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://nourcairo.github.io/">
+<meta property="og:title" content="نور القاهرة | كهرباء وكاميرات وتكييف وأجهزة مستعملة">
+<meta property="og:description" content="تأسيس وتشطيب وصيانة الكهرباء، وكاميرات ودش وإنترنت وأقفال ذكية، وصيانة التكييف، وأجهزة مستعملة بحالة الجديد في القاهرة الجديدة.">
+<meta property="og:image" content="https://nourcairo.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="شعار نور القاهرة">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="نور القاهرة | كهرباء وكاميرات وتكييف وأجهزة مستعملة">
+<meta name="twitter:description" content="تأسيس وتشطيب وصيانة الكهرباء، وكاميرات ودش وإنترنت وأقفال ذكية، وصيانة التكييف، وأجهزة مستعملة بحالة الجديد في القاهرة الجديدة.">
+<meta name="twitter:image" content="https://nourcairo.github.io/og-image.png">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
@@ -33,7 +50,11 @@ header b{font-family:var(--fs);color:var(--gold);font-size:17px}
 .card:active{background:#efe6cf}
 .used{margin-top:12px;border:1px dashed var(--gold);border-radius:14px;padding:10px 8px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 .used b{font-family:var(--fs);font-size:15px;color:var(--gd);grid-column:1/-1;padding:0 4px}
-.used span{text-align:center;font-size:14px;padding:7px 0;border-radius:8px;background:var(--paper);border:1px solid var(--gold);white-space:nowrap}
+.chip{font-family:var(--fb);font-size:14px;line-height:1.4;min-height:40px;padding:8px 12px;border-radius:8px;background:var(--paper);border:1px solid var(--gold);color:var(--ink);white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none}
+.chip:active{background:#efe6cf}
+html[dir=ltr] .used{display:flex;flex-wrap:wrap;justify-content:center}
+html[dir=ltr] .used b{flex:0 0 100%;text-align:center}
+@media (max-width:359px){html[dir=rtl] .used{display:flex;flex-wrap:wrap;justify-content:center}html[dir=rtl] .used b{flex:0 0 100%;text-align:center}}
 .steps{list-style:none;display:flex;gap:8px;margin-top:12px}
 .steps li{flex:1;text-align:center;font-size:15px;padding:10px 4px;border-radius:12px;background:#fff;border:1px solid var(--gold)}
 .steps b{display:block;width:24px;height:24px;line-height:24px;margin:0 auto 3px;border-radius:50%;background:var(--gold);color:var(--ink);font-family:var(--fs);font-size:13px}
@@ -59,44 +80,51 @@ footer a.tel{display:block;font-family:var(--fs);color:var(--ink);font-size:21px
 body,.panel{background-color:#f7f5f0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'><g fill='none' stroke='%23c9a24a' stroke-opacity='0.16' stroke-width='1.2'><path d='M24 4 L44 24 L24 44 L4 24 Z'/><path d='M24 14 L34 24 L24 34 L14 24 Z'/><circle cx='24' cy='24' r='2.5' fill='%23c9a24a' fill-opacity='0.16' stroke='none'/></g></svg>");background-size:48px 48px}
 .main{background:none}footer{background:#f7f5f0;margin:0 -14px;padding:16px 14px 8px}
 .lang{display:flex;gap:3px;margin-inline-start:auto;padding:2px;border:1px solid var(--gold);border-radius:10px}
-.lang button{min-height:30px;padding:0 9px;border:0;border-radius:8px;background:none;color:var(--gold-soft);font-family:var(--fs);font-size:13px;font-weight:700;cursor:pointer}
+.lang button{min-height:44px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--gold-soft);font-family:var(--fs);font-size:14px;font-weight:700;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
-.used span{cursor:pointer}
-html[dir=ltr] .used{display:flex;flex-wrap:wrap;gap:6px}
-html[dir=ltr] .used b{flex:0 0 100%}
-html[dir=ltr] .used span{flex:0 0 auto;padding:7px 12px}
 html[dir=ltr] .pbody li{padding-right:0;padding-left:18px}
 html[dir=ltr] .pbody li:before{right:auto;left:0}
 </style></head><body><div class="top"><div class="wrap">
-<header><img src="icon.png" alt="شعار نور القاهرة" width="40" height="40"><b data-en="Nour El Qahera">نور القاهرة</b><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="ar" aria-pressed="true">AR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div></header>
+<header><img src="icon.png" alt="شعار نور القاهرة" width="40" height="40"><b data-en="Nour El Qahera">نور القاهرة</b><div class="lang" role="group" aria-label="اللغة / Language"><button type="button" data-lang="ar" aria-label="العربية" aria-pressed="true">AR</button><button type="button" data-lang="en" aria-label="English" aria-pressed="false">EN</button></div></header>
 <section class="hero"><h1 data-en="From foundation to finishing and maintenance<br><span>in New Cairo</span>">من التأسيس للتشطيب والصيانة<br><span>في القاهرة الجديدة</span></h1>
 
 <a class="btn" data-en-msg="Hello, I would like to ask about your services - Nour El Qahera" data-en="Contact us on WhatsApp" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9">تواصل عبر واتساب</a></section></div></div>
 <div class="wrap main">
 <section class="box"><h2 data-en="Our services">خدماتنا</h2><div class="grid"><a class="card" data-en-msg="Hello, I would like to book electrical installation, finishing or maintenance - Nour El Qahera" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%20%D8%A3%D9%88%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D8%A3%D9%88%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"><h3 data-en="Electrical installation, finishing and maintenance">تأسيس وتشطيب وصيانة الكهرباء</h3><p data-en="Wiring, panels, lighting and fault detection">تمديدات ولوحات وإضاءة وكشف الأعطال</p></a><a class="card" data-en-msg="Hello, I would like to book camera, satellite, internet and smart lock installation - Nour El Qahera" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA%20%D9%88%D8%AF%D8%B4%20%D9%88%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA%20%D9%88%D8%A3%D9%82%D9%81%D8%A7%D9%84%20%D8%B0%D9%83%D9%8A%D8%A9%20%D9%88%D8%A5%D9%86%D8%AA%D8%B1%D9%83%D9%85%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"><h3 data-en="Cameras, satellite, internet and smart locks">كاميرات ودش وإنترنت وأقفال ذكية</h3><p data-en="Installation and setup of cameras, intercoms and smart locks">تركيب وضبط الكاميرات والإنتركم والأقفال الذكية</p></a><a class="card" data-en-msg="Hello, I would like to book air conditioning maintenance - Nour El Qahera" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%AA%D9%83%D9%8A%D9%8A%D9%81%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"><h3 data-en="Air conditioning maintenance">صيانة التكييف</h3><p data-en="By a specialist team">بفريق متخصص</p></a><a class="card" data-en-msg="Hello, I would like to know which used appliances are available - Nour El Qahera" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D9%84%D8%A9%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"><h3 data-en="Used appliances">أجهزة مستعملة</h3><p data-en="In like-new condition">بحالة الجديد</p></a></div>
-<div class="used"><b data-en="Used appliances available">أجهزة مستعملة متاحة</b><span data-en="Refrigerators">ثلاجات</span><span data-en="Washing machines">غسالات</span><span data-en="Air conditioners">تكييفات</span><span data-en="Water heaters">سخانات</span><span data-en="Televisions">شاشات</span></div></section>
+<div class="used"><b data-en="Used appliances available">أجهزة مستعملة متاحة</b><button type="button" class="chip" data-en="Refrigerators">ثلاجات</button><button type="button" class="chip" data-en="Washing machines">غسالات</button><button type="button" class="chip" data-en="Air conditioners">تكييفات</button><button type="button" class="chip" data-en="Water heaters">سخانات</button><button type="button" class="chip" data-en="Televisions">شاشات</button></div></section>
 <ol class="steps"><li><b>1</b><span data-en="WhatsApp message">رسالة واتساب</span></li><li><b>2</b><span data-en="Free site visit">معاينة مجانية</span></li><li><b>3</b><span data-en="Quotation">عرض سعر</span></li></ol>
 <footer><span data-en="Serving all of New Cairo">نخدم القاهرة الجديدة بالكامل</span><a class="tel" href="tel:+201004476962">01004476962</a>
 <a class="btn" data-en-msg="Hello, I would like to ask about your services - Nour El Qahera" data-en="WhatsApp" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9">واتساب</a></footer>
 </div><div class="panel" id="p0" role="dialog" aria-modal="true" aria-label="كهرباء: تأسيس وتشطيب وصيانة" data-en-aria="Electrical: installation, finishing and maintenance" hidden><div class="pbar"><button class="back" type="button" data-close data-en="← Back">→ رجوع</button><span data-en="Nour El Qahera">نور القاهرة</span></div><div class="pbody"><h2 data-en="Electrical: installation, finishing and maintenance">كهرباء: تأسيس وتشطيب وصيانة</h2><ul><li data-en="Electrical wiring for apartments, villas and shops">تمديدات كهربائية للشقق والفلل والمحلات</li><li data-en="Electrical boards and load distribution">لوحات كهرباء وتوزيع الأحمال</li><li data-en="Lighting points, sockets and switches">نقاط إضاءة وبرايز ومفاتيح</li><li data-en="Fault detection and repair">كشف الأعطال وإصلاحها</li></ul></div><div class="pfoot"><a class="btn" data-en-msg="Hello, I would like to book electrical installation, finishing or maintenance - Nour El Qahera" data-en="Book on WhatsApp" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%20%D8%A3%D9%88%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D8%A3%D9%88%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9">احجز عبر واتساب</a></div></div>
-<div class="panel" id="p1" role="dialog" aria-modal="true" aria-label="كاميرات ودش وإنترنت وأقفال ذكية" data-en-aria="Cameras, satellite, internet and smart locks" hidden><div class="pbar"><button class="back" type="button" data-close data-en="← Back">→ رجوع</button><span data-en="Nour El Qahera">نور القاهرة</span></div><div class="pbody"><h2 data-en="Cameras, satellite, internet and smart locks">كاميرات ودش وإنترنت وأقفال ذكية</h2><ul><li data-en="Installation of indoor and outdoor surveillance cameras">تركيب كاميرات مراقبة داخلية وخارجية</li><li data-en="Satellite dish installation and signal adjustment">تركيب أطباق الدش وظبط الإشارة</li><li data-en="Internet networks and Wi-Fi distribution">شبكات إنترنت وتوزيع الواي فاي</li><li data-en="Fingerprint and code smart locks for doors and gates">تركيب أقفال ذكية بالبصمة والكود للأبواب والبوابات</li><li data-en="Intercom installation">تركيب إنتركم</li></ul></div><div class="pfoot"><a class="btn" data-en-msg="Hello, I would like to book camera, satellite, internet and smart lock installation - Nour El Qahera" data-en="Book on WhatsApp" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA%20%D9%88%D8%AF%D8%B4%20%D9%88%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA%20%D9%88%D8%A3%D9%82%D9%81%D8%A7%D9%84%20%D8%B0%D9%83%D9%8A%D8%A9%20%D9%88%D8%A5%D9%86%D8%AA%D8%B1%D9%83%D9%85%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9">احجز عبر واتساب</a></div></div>
+<div class="panel" id="p1" role="dialog" aria-modal="true" aria-label="كاميرات ودش وإنترنت وأقفال ذكية" data-en-aria="Cameras, satellite, internet and smart locks" hidden><div class="pbar"><button class="back" type="button" data-close data-en="← Back">→ رجوع</button><span data-en="Nour El Qahera">نور القاهرة</span></div><div class="pbody"><h2 data-en="Cameras, satellite, internet and smart locks">كاميرات ودش وإنترنت وأقفال ذكية</h2><ul><li data-en="Installation of indoor and outdoor surveillance cameras">تركيب كاميرات مراقبة داخلية وخارجية</li><li data-en="Satellite dish installation and signal adjustment">تركيب أطباق الدش وضبط الإشارة</li><li data-en="Internet networks and Wi-Fi distribution">شبكات إنترنت وتوزيع الواي فاي</li><li data-en="Fingerprint and code smart locks for doors and gates">تركيب أقفال ذكية بالبصمة والكود للأبواب والبوابات</li><li data-en="Intercom installation">تركيب إنتركم</li></ul></div><div class="pfoot"><a class="btn" data-en-msg="Hello, I would like to book camera, satellite, internet and smart lock installation - Nour El Qahera" data-en="Book on WhatsApp" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA%20%D9%88%D8%AF%D8%B4%20%D9%88%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA%20%D9%88%D8%A3%D9%82%D9%81%D8%A7%D9%84%20%D8%B0%D9%83%D9%8A%D8%A9%20%D9%88%D8%A5%D9%86%D8%AA%D8%B1%D9%83%D9%85%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9">احجز عبر واتساب</a></div></div>
 <div class="panel" id="p2" role="dialog" aria-modal="true" aria-label="صيانة التكييف" data-en-aria="Air conditioning maintenance" hidden><div class="pbar"><button class="back" type="button" data-close data-en="← Back">→ رجوع</button><span data-en="Nour El Qahera">نور القاهرة</span></div><div class="pbody"><h2 data-en="Air conditioning maintenance">صيانة التكييف</h2><ul><li data-en="Air conditioner maintenance and cleaning by a specialist team">صيانة وتنظيف التكييفات بفريق متخصص</li><li data-en="Refrigerant charging and leak repair">شحن فريون وإصلاح التسريبات</li><li data-en="Air conditioner removal and installation">فك وتركيب التكييفات</li><li data-en="Fault detection and repair">كشف الأعطال وإصلاحها</li></ul></div><div class="pfoot"><a class="btn" data-en-msg="Hello, I would like to book air conditioning maintenance - Nour El Qahera" data-en="Book on WhatsApp" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%AA%D9%83%D9%8A%D9%8A%D9%81%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9">احجز عبر واتساب</a></div></div>
 <div class="panel" id="p3" role="dialog" aria-modal="true" aria-label="أجهزة مستعملة" data-en-aria="Used appliances" hidden><div class="pbar"><button class="back" type="button" data-close data-en="← Back">→ رجوع</button><span data-en="Nour El Qahera">نور القاهرة</span></div><div class="pbody"><h2 data-en="Used appliances">أجهزة مستعملة</h2><ul><li data-en="Used air conditioners in like-new condition">تكييفات مستعملة بحالة الجديد</li><li data-en="Used washing machines in like-new condition">غسالات مستعملة بحالة الجديد</li><li data-en="Used refrigerators in like-new condition">ثلاجات مستعملة بحالة الجديد</li><li data-en="Used water heaters in like-new condition">سخانات مستعملة بحالة الجديد</li><li data-en="Used televisions in like-new condition">شاشات مستعملة بحالة الجديد</li><li data-en="Small household appliances">أجهزة منزلية خفيفة</li></ul></div><div class="pfoot"><a class="btn" data-en-msg="Hello, I would like to know which used appliances are available - Nour El Qahera" data-en="Book on WhatsApp" href="https://wa.me/201004476962?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D9%84%D8%A9%20%E2%80%94%20%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9">احجز عبر واتساب</a></div></div>
 <script>
 (function(){
 var AR_TITLE=document.title;
 var EN_TITLE="Nour El Qahera | Electricity, Cameras, Air Conditioning and Used Appliances";
-var open=null;
-function show(i){var p=document.getElementById('p'+i);if(!p)return;p.hidden=false;p.scrollTop=0;open=p;document.body.style.overflow='hidden';
-try{history.pushState({p:i},'')}catch(e){}}
-function hide(fromPop){if(!open)return;open.hidden=true;open=null;document.body.style.overflow='';
+var descEl=document.querySelector('meta[name="description"]');
+var AR_DESC=descEl?descEl.getAttribute('content'):'';
+var EN_DESC="Electrical installation, finishing and maintenance, cameras, satellite, internet and smart locks, air conditioning maintenance and used appliances in New Cairo.";
+var KEY='nour-lang';
+var open=null,lastFocus=null;
+var pageEls=[document.querySelector('.top'),document.querySelector('.main')];
+function setInert(on){for(var i=0;i<pageEls.length;i++){var el=pageEls[i];if(!el)continue;if(on){el.setAttribute('inert','')}else{el.removeAttribute('inert')}}}
+function focusEl(el){if(!el||!el.focus)return;try{el.focus({preventScroll:true})}catch(e){try{el.focus()}catch(e2){}}}
+function show(i,noPush){var p=document.getElementById('p'+i);if(!p)return;
+lastFocus=document.activeElement;
+p.hidden=false;p.scrollTop=0;open=p;document.body.style.overflow='hidden';setInert(true);
+focusEl(p.querySelector('[data-close]'));
+if(!noPush){try{history.pushState({p:i},'')}catch(e){}}}
+function hide(fromPop){if(!open)return;var p=open;open=null;p.hidden=true;document.body.style.overflow='';setInert(false);
+var f=lastFocus;lastFocus=null;focusEl(f);
 if(!fromPop){try{if(history.state&&history.state.p!==undefined)history.back()}catch(e){}}}
 var cs=document.querySelectorAll('.card');
 for(var i=0;i<cs.length;i++){(function(i){cs[i].addEventListener('click',function(e){e.preventDefault();show(i)})})(i)}
-var ch=document.querySelectorAll('.used span');
+var ch=document.querySelectorAll('.chip');
 for(var k=0;k<ch.length;k++){(function(el){el.addEventListener('click',function(e){e.preventDefault();show(3)})})(ch[k])}
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-close]'))hide(false)});
-window.addEventListener('popstate',function(){hide(true)});
+window.addEventListener('popstate',function(e){var st=e.state;if(st&&st.p!==undefined){show(st.p,true)}else{hide(true)}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')hide(false)});
 var i18n=document.querySelectorAll('[data-en]');
 for(var a=0;a<i18n.length;a++){i18n[a].setAttribute('data-ar',i18n[a].innerHTML)}
@@ -105,15 +133,19 @@ for(var b=0;b<wlinks.length;b++){wlinks[b].setAttribute('data-ar-href',wlinks[b]
 var ariaEls=document.querySelectorAll('[data-en-aria]');
 for(var c=0;c<ariaEls.length;c++){ariaEls[c].setAttribute('data-ar-aria',ariaEls[c].getAttribute('aria-label')||'')}
 var langBtns=document.querySelectorAll('[data-lang]');
-function setLang(l){var en=(l==='en');
+function setLang(l,save){var en=(l==='en');
 document.documentElement.lang=en?'en':'ar';
 document.documentElement.dir=en?'ltr':'rtl';
 for(var a=0;a<i18n.length;a++){i18n[a].innerHTML=en?i18n[a].getAttribute('data-en'):i18n[a].getAttribute('data-ar')}
 for(var b=0;b<wlinks.length;b++){wlinks[b].setAttribute('href',en?('https://wa.me/201004476962?text='+encodeURIComponent(wlinks[b].getAttribute('data-en-msg'))):wlinks[b].getAttribute('data-ar-href'))}
 for(var c=0;c<ariaEls.length;c++){ariaEls[c].setAttribute('aria-label',en?ariaEls[c].getAttribute('data-en-aria'):ariaEls[c].getAttribute('data-ar-aria'))}
 document.title=en?EN_TITLE:AR_TITLE;
+if(descEl){descEl.setAttribute('content',en?EN_DESC:AR_DESC)}
 for(var d=0;d<langBtns.length;d++){langBtns[d].setAttribute('aria-pressed',langBtns[d].getAttribute('data-lang')===l?'true':'false')}
-}
+if(save!==false){try{localStorage.setItem(KEY,l)}catch(e){}}}
 for(var e=0;e<langBtns.length;e++){(function(btn){btn.addEventListener('click',function(){setLang(btn.getAttribute('data-lang'))})})(langBtns[e])}
+var pref=null,m=/[?&]lang=(en|ar)(?:&|$)/.exec(location.search);
+if(m){pref=m[1]}else{try{pref=localStorage.getItem(KEY)}catch(err){}}
+if(pref==='en'){setLang('en',false)}
 })();
 </script></body></html>
