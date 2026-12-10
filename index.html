@@ -48,13 +48,10 @@ header b{font-family:var(--fs);color:var(--gold);font-size:17px}
 .card p{font-size:14px;color:var(--muted);line-height:1.5}
 .card.wide{grid-column:1/-1;min-height:84px}
 .card:active{background:#efe6cf}
-.used{margin-top:12px;border:1px dashed var(--gold);border-radius:14px;padding:10px 8px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
-.used b{font-family:var(--fs);font-size:15px;color:var(--gd);grid-column:1/-1;padding:0 4px}
+.used{margin-top:12px;border:1px dashed var(--gold);border-radius:14px;padding:10px 8px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.used b{font-family:var(--fs);font-size:15px;color:var(--gd);flex:0 0 100%;padding:0 4px;text-align:center}
 .chip{font-family:var(--fb);font-size:14px;line-height:1.4;min-height:40px;padding:8px 12px;border-radius:8px;background:var(--paper);border:1px solid var(--gold);color:var(--ink);white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none}
 .chip:active{background:#efe6cf}
-html[dir=ltr] .used{display:flex;flex-wrap:wrap;justify-content:center}
-html[dir=ltr] .used b{flex:0 0 100%;text-align:center}
-@media (max-width:359px){html[dir=rtl] .used{display:flex;flex-wrap:wrap;justify-content:center}html[dir=rtl] .used b{flex:0 0 100%;text-align:center}}
 .steps{list-style:none;display:flex;gap:8px;margin-top:12px}
 .steps li{flex:1;text-align:center;font-size:15px;padding:10px 4px;border-radius:12px;background:#fff;border:1px solid var(--gold)}
 .steps b{display:block;width:24px;height:24px;line-height:24px;margin:0 auto 3px;border-radius:50%;background:var(--gold);color:var(--ink);font-family:var(--fs);font-size:13px}
